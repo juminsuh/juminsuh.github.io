@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hello, I am an undergraduate student at Ewha Womans University. My research interest is the **Trustworthy LLMs, Uncertainty Estimation, Grounded Reasoning, Evaluation and Benchmarking**. 
+Hello, I am an undergraduate student at Ewha Womans University. My research interests are **Trustworthy LLMs, Uncertainty Estimation, Grounded Reasoning, Evaluation and Benchmarking**. 
 
 I am currently conducting research on grounded reasoning: Designing reinforcement learning rewards that encourage LLMs to ask for missing context instead of assuming it, and to answer correctly once it is provided.
 
