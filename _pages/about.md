@@ -35,12 +35,12 @@ If you have any questions about me or want to collaborate with me, please feel f
 👩‍💻 Research Experience
 ======
 * Language & Knowledge Intelligence Lab (Jun. 2024 - Present) [[Homepage]](https://lki.ewha.ac.kr/)
-  * Undergraduate Research Assistant |  Advisor: Prof. Hyunsoo Cho
+  * Undergraduate Research Assistant, Advisor: Prof. Hyunsoo Cho
   * MAPLE (Feb. 2026 – Oct. 2026): Built a benchmark of facts verified to appear in LLM training data with metrics for correctness trade-offs, probability rank shifts, and gains beyond sampling. Across six methods and six LLMs, prompting showed large accuracy trade-offs, while decoding and steering offered limited gains over sampling [P.1].
   * Cleanse (Dec. 2024 – May 2025): Developed a clustering-based uncertainty estimation metric inspired by the Dunn index, improving average AUROC from 0.773 to 0.803 over the strongest baseline [W.1].
 
 * Capstone Research Project (Sep. 2025 – Feb. 2026) [[Manuscript]](https://juminsuh.github.io/PIP-Bench/assets/paper.pdf) [[Code]](https://github.com/juminsuh/PIP-Bench)
-  * Undergraduate Researcher | Advisor: Prof. Junhyug Noh
+  * Undergraduate Researcher, Advisor: Prof. Junhyug Noh
   * Independently built PIP-Bench, a benchmark for identity and prompt preservation in personalized image generation, with a rubric-guided MLLM evaluator that diagnoses failures through multiple-choice questions.
 
 
