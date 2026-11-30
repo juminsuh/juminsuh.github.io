@@ -38,7 +38,7 @@ If you have any questions about me or want to collaborate with me, please feel f
 👩‍💻 Experience
 ======
 * Language & Knowledge Intelligence Lab (Jun. 2024 - Present) [[homepage]](https://lki.ewha.ac.kr/)
-  * Undergraduate Research Assistant
+  * Undergraduate Research Assistant |  Advisor: Prof. Hyunsoo Cho
   * Trustworthy LLMs, Uncertainty Estimation, Grounded Reasoning, Evaluation and Benchmarking*
 * Prometheus: AI Club (Sep. 2025 - Present)
   * Development Team Leader (Sep. 2026 - Present)
