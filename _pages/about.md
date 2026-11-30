@@ -32,6 +32,7 @@ If you have any questions about me or want to collaborate with me, please feel f
 [B.1] Yoonseo Chung, Jeonghyun Kim, MiYeon Kim, **Minsuh Joo**, Hyunsoo  Cho (2025). Foundations of LLMs and Financial Applications. Publisher: _Finance and Large Language Models, Springer Nature_, ISBN: 978-981-96-5832-9.
 
 
+
 👩‍💻 Research Experience
 ======
 * Language & Knowledge Intelligence Lab (Jun. 2024 - Present) [[Homepage]](https://lki.ewha.ac.kr/)
@@ -44,10 +45,6 @@ If you have any questions about me or want to collaborate with me, please feel f
   * Independently built PIP-Bench, a benchmark for identity and prompt preservation in personalized image generation, with a rubric-guided MLLM evaluator that diagnoses failures through multiple-choice questions.
 
 
-🔍 Projects
-======
-* Detailed for projects are shown at my [CV](./files/Minsuh_Joo_CV.pdf).
-
 
 🏆 Honors & Awards
 ======
@@ -57,6 +54,22 @@ If you have any questions about me or want to collaborate with me, please feel f
 * MIXUP AI Datathon 3rd Prize: Upstage Solar API Prompt Engineering (2025)
 * Academic Excellence Awards (2024 - 2026)
 * Undergraduate Research Opportunities Program (2024)
+
+
+🔍 Projects
+======
+* PuBaO: Voice-Based Psychological Counseling System (Mar. 2026 - Aug. 2026) [[Code]](https://github.com/juminsuh/pubao)
+  * Designed a LangGraph workflow for empathetic response, sufficiency assessment, and dialogue routing. 
+  * Reduced response latency from 6s to 1.44s by parallelizing reflection and assessment steps.
+  * Implemented generating psychological profiles based on Satir's Iceberg Model.
+* CORDE: Outfit Recommendation Chatbot (Sep. 2025 - Feb. 2026) [[Code]](https://github.com/juminsuh/CORDE_FashionCoordinator)
+  * Built a two-stage pipeline of constraint filtering and LLM reranking served via FastAPI.
+  * Constructed category-specific FAISS indexes for style- and occasion-based retrieval.
+  * Crawled and structured fashion product images and metadata from an e-commerce site.
+* Option-Specific RAG for LLM Question Answering (Oct. 2025 - Dec. 2025) [[Code]](https://github.com/juminsuh/Team5_NLP_Upstage)
+  * Designed a RAG pipeline which retrieves evidence per answer option and predicts with a majority-voting ensemble.
+  * Iteratively refined a prompt by incorporating validation error patterns into execution protocols.
+  * Achieved 88\% validation accuracy and 81\% test accuracy, securing 3rd of 12 teams. 
 
 
 🛠️ Skills 
