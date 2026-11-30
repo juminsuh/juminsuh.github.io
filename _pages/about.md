@@ -69,7 +69,7 @@ If you have any questions about me or want to collaborate with me, please feel f
 * Option-Specific RAG for LLM Question Answering (Oct. 2025 - Dec. 2025) [[Code]](https://github.com/juminsuh/Team5_NLP_Upstage)
   * Designed a RAG pipeline which retrieves evidence per answer option and predicts with a majority-voting ensemble.
   * Iteratively refined a prompt by incorporating validation error patterns into execution protocols.
-  * Achieved 88\% validation accuracy and 81\% test accuracy, securing 3rd of 12 teams. 
+  * Achieved 88% validation accuracy and 81% test accuracy, securing 3rd of 12 teams. 
 
 
 🛠️ Skills 
