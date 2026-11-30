@@ -25,32 +25,28 @@ If you have any questions about me or want to collaborate with me, please feel f
 
 📄 Publications
 ======
-[W.1] **Minsuh Joo**, Hyunsoo Cho (2025). Cleanse: Uncertainty Estimation Approach Using Clustering-based Semantic Consistency in LLMs. In _ACL 2025 Workshop (oral) - GEM2 (Generation, Evaluation & Metrics)_ [[slides]](http://juminsuh.github.io/files/slide_Cleanse.pdf) [[pdf]](http://juminsuh.github.io/files/37_Cleanse_Uncertainty_Estimat.pdf) [[arxiv]](https://arxiv.org/abs/2507.14649) [[code]](https://github.com/juminsuh/Cleanse)
+[W.1] **Minsuh Joo**, Hyunsoo Cho (2025). Cleanse: Uncertainty Estimation Approach Using Clustering-based Semantic Consistency in LLMs. In _ACL 2025 Workshop (oral) - GEM2 (Generation, Evaluation & Metrics)_ [[Slides]](http://juminsuh.github.io/files/slide_Cleanse.pdf) [[arxiv]](https://arxiv.org/abs/2507.14649) [[Code]](https://github.com/juminsuh/Cleanse)
 
-[P.1] **Minsuh Joo**, Youna Kim, Choonghyun Park, Soo Kyung Kim, Hyunsoo Cho. (2026). MAPLE: A Multi-Axis Parametric Knowledge Extraction Lens for LLM Evaluation. arXiv preprint. [[arxiv]](https://arxiv.org/abs/2610.19827) [[code]](https://github.com/juminsuh/MAPLE)
+[P.1] **Minsuh Joo**, Youna Kim, Choonghyun Park, Soo Kyung Kim, Hyunsoo Cho. (2026). MAPLE: A Multi-Axis Parametric Knowledge Extraction Lens for LLM Evaluation. arXiv preprint. [[arxiv]](https://arxiv.org/abs/2610.19827) [[Code]](https://github.com/juminsuh/MAPLE)
 
 [B.1] Yoonseo Chung, Jeonghyun Kim, MiYeon Kim, **Minsuh Joo**, Hyunsoo  Cho (2025). Foundations of LLMs and Financial Applications. Publisher: _Finance and Large Language Models, Springer Nature_, ISBN: 978-981-96-5832-9.
+
+
+👩‍💻 Research Experience
+======
+* Language & Knowledge Intelligence Lab (Jun. 2024 - Present) [[Homepage]](https://lki.ewha.ac.kr/)
+  * Undergraduate Research Assistant |  Advisor: Prof. Hyunsoo Cho
+  * MAPLE (Feb. 2026 – Oct. 2026): Built a benchmark of facts verified to appear in LLM training data with metrics for correctness trade-offs, probability rank shifts, and gains beyond sampling. Across six methods and six LLMs, prompting showed large accuracy trade-offs, while decoding and steering offered limited gains over sampling [P.1].
+  * Cleanse (Dec. 2024 – May 2025): Developed a clustering-based uncertainty estimation metric inspired by the Dunn index, improving average AUROC from 0.773 to 0.803 over the strongest baseline [W.1].
+
+* Capstone Research Project (Sep. 2025 – Feb. 2026) [[Manuscript]](https://juminsuh.github.io/PIP-Bench/assets/paper.pdf) [[Code]](https://github.com/juminsuh/PIP-Bench)
+  * Undergraduate Researcher | Advisor: Prof. Junhyug Noh
+  * Independently built PIP-Bench, a benchmark for identity and prompt preservation in personalized image generation, with a rubric-guided MLLM evaluator that diagnoses failures through multiple-choice questions.
+
 
 🔍 Projects
 ======
 * Detailed for projects are shown at my [CV](./files/Minsuh_Joo_CV.pdf).
-
-👩‍💻 Experience
-======
-* Language & Knowledge Intelligence Lab (Jun. 2024 - Present) [[homepage]](https://lki.ewha.ac.kr/)
-  * Undergraduate Research Assistant |  Advisor: Prof. Hyunsoo Cho
-  * Trustworthy LLMs, Uncertainty Estimation, Grounded Reasoning, Evaluation and Benchmarking*
-* Prometheus: AI Club (Sep. 2025 - Present)
-  * Development Team Leader (Sep. 2026 - Present)
-* Euron: Deep Learning Club (Mar. 2024 - Aug. 2024)
-  * Team member
-  * Deep learning study & NLP project 
-* KanghwaSisters: Reinforcement Learning Club (Mar. 2024 - July 2024)
-  * Team member
-  * Reinforcement learning study & DQN project
-* Student Council of Department of Artificial Intelligence (Mar. 2023 - Dec. 2024)
-  * Planning committee member   
-
 
 
 🏆 Honors & Awards
